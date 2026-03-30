@@ -1,0 +1,186 @@
+/* RESETE DO CSS */
+
+body {
+    margin: 0;
+    background: radial-gradient(circle at bottom, #0a0a2a, #000);
+    color: white;
+    font-family: 'Segoe UI', sans-serif;
+    overflow-x: hidden;
+}
+
+/* EFEITO ESTRELAS */
+.overlay {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: url("https://www.transparenttextures.com/patterns/stardust.png");
+    opacity: 0.2;
+    z-index: -1;
+}
+
+/* TÍTULO */
+.title {
+    font-size: 3rem;
+    color: #00eaff;
+    text-shadow: 0 0 15px #00eaff;
+}
+
+.subtitle {
+    color: #ff00ff;
+    text-shadow: 0 0 10px #ff00ff;
+}
+
+.highlight {
+    letter-spacing: 2px;
+}
+
+/* INFO */
+.info h5 {
+    margin-top: 20px;
+    color: #00eaff;
+}
+
+.info ul {
+    list-style: none;
+    padding: 0;
+}
+
+.info li::before {
+    content: "✔ ";
+    color: #00ffcc;
+}
+
+/* CAIXA DE PREÇO */
+.price-box {
+    margin: 20px 0;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+
+    background: linear-gradient(#0a0a2a, #0a0a2a) padding-box,
+        linear-gradient(45deg, #00eaff, #ff00ff) border-box;
+
+    border: 2px solid transparent;
+    animation: glow 2s infinite alternate;
+}
+
+.price-box h2 {
+    color: #00ffcc;
+}
+
+/* CONTATO */
+.contact {
+    color: #00eaff;
+    text-shadow: 0 0 10px #00eaff;
+}
+
+/* ANIMAÇÃO */
+@keyframes glow {
+    from {
+        box-shadow: 0 0 10px #00eaff;
+    }
+
+    to {
+        box-shadow: 0 0 25px #ff00ff;
+    }
+}
+
+/* FADE-IN */
+.fade-in {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: 0.8s;
+}
+
+.fade-in.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+    .info {
+        text-align: center;
+    }
+}
+
+/* FORMULÁRIO */
+.contact-form {
+    max-width: 500px;
+    margin: auto;
+}
+
+/* INPUTS */
+.form-control {
+    background: #0a0a2a;
+    border: 1px solid #00eaff;
+    color: white;
+}
+
+.form-control::placeholder {
+    color: #ccc;
+}
+
+.form-control:focus {
+    border-color: #ff00ff;
+    box-shadow: 0 0 10px #ff00ff;
+    background: #0a0a2a;
+    color: white;
+}
+
+/* BOTÃO NEON */
+.btn-neon {
+    background: transparent;
+    border: 2px solid #00eaff;
+    color: #00eaff;
+    transition: 0.3s;
+}
+
+.btn-neon:hover {
+    background: #00eaff;
+    color: black;
+    box-shadow: 0 0 15px #00eaff;
+}
+
+.btn-whatsapp {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 20px;
+
+    border: 2px solid #25D366;
+    color: #25D366;
+    background: transparent;
+
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.btn-whatsapp:hover {
+    background: #25D366;
+    color: black;
+    box-shadow: 0 0 15px #25D366;
+}
+
+.whatsapp-float {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+
+    background: #25D366;
+    color: white;
+
+    font-size: 24px;
+    padding: 15px;
+    border-radius: 50%;
+
+    box-shadow: 0 0 15px #25D366;
+    z-index: 999;
+}
+
+.whatsapp-float:hover {
+    transform: scale(1.1);
+}
+
